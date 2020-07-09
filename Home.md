@@ -8,7 +8,7 @@ Welcome to the survey-donkey wiki!
 
 * Survey creation with and without a template.
 
-* Sharing surveys over email or by username
+* Sharing surveys over email/url/username
 
 * Filling out and submitting a survey
 
