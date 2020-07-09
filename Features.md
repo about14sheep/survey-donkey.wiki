@@ -26,7 +26,7 @@ SurveyDoneky, a SurveyMonkey clone, is a site that allows users to create and sh
     * Users are given a form with a text field where they can write their question, followed by a drop-down menu to choose the question type.
     * Selecting save adds question to preview form
 
-### 4. Sharing surveys over with URL
+### 4. Sharing surveys with URL
 -  Users can then share the survey (survey url) and view their created surveys in their profile page.
 
 ### 5. Filling out and submitting a survey
@@ -42,6 +42,7 @@ SurveyDoneky, a SurveyMonkey clone, is a site that allows users to create and sh
 ### 7. Heroku hosting and Database management
 
 ### 8. High-quality README.md and documentation 
+
 
 ### Stretch Objectives:
 - Ability to make surveys private
