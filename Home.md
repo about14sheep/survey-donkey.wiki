@@ -4,7 +4,7 @@ Welcome to the survey-donkey wiki!
 
 [SurveyDonkey Live](https://www.surveymonkey.com/surveydonkey-does-not-exist-yet/)
 - [MVP Features](https://github.com/about14sheep/survey-donkey/wiki/Features)
-- [Routes](https://github.com/about14sheep/survey-donkey/wiki/Routes)
+- [Routes](https://github.com/about14sheep/survey-donkey/wiki/Routes-API)
 
 
 
