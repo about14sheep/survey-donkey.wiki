@@ -26,51 +26,27 @@ SurveyDoneky, a SurveyMonkey clone, is a site that allows users to create and sh
     * Users are given a form with a text field where they can write their question, followed by a drop-down menu to choose the question type.
     * Selecting save adds question to preview form
 
-### 4. Sharing surveys with URL
--  Users can then share the survey (survey url) and view their created surveys in their profile page.
-
-### 5. Filling out and submitting a survey
-- Users will be shown the survey form to fill out.
-- Once completed, submit button (only active while all questions are filled out and validated) will update results in the database.
-
-### 6. Interactive survey results
+### 4. Survey results
+- Once a survey is filled out, a submit button (only active while all questions are filled out and validated) will update results in the database.
+- Depending on the type of question, the answers will post to specific tables so that the app can analyze survey results.
 - For each question, include results depending on question type:
     * Short answer questions will have a link to a table with all provided responses.
     * Multiple choice, fill in the blank, and scrolls will have bar chart showing responses
     * True false will be represented with a pie chart
 
-### 7. Heroku hosting and Database management
+### 5. Users will be able to rate and upvote surveys
+- Surveys can be sorted by popularity
 
-### 8. High-quality README.md and documentation 
+### 6. Heroku hosting and Database management
+
+### 7. High-quality README.md and documentation 
 
 
-### Stretch Objectives:
+### Bonus Objectives:
 - Ability to make surveys private
 - Different survey templates.
 -  Extra advertisement about why user should use survey donkey on the home page.
 - allow users to add different aesthetics to surveys
 - Give users the ability to email surveys
-
-
-### Pages
-- All pages will have:
-    * navbar with link to create survey, user dashboard, account settings (edit user info), sign out button
-- Home page 
-    * cool text animation with different potential questions
-    * get started/sign-in button (profile creation)
-
--  User dashboard
-    * create survey button
-    * list of user-created surveys
-    * list of user's in progress surveys
-    * list of user's filled out surveys (created by others)
-    * notification field for new incoming survey responses
-
-- View specific survey results page
-- Public feed of surveys sorted by popularity (upvotes)
-    * ability to take survey
-    * ability to upvote survey
-    * ability to grab link to survey
-- Survey creation page
 
 
