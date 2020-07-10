@@ -1,0 +1,46 @@
+# Routes/API
+Routes and API references
+
+## Routes Reference
+### Page Routes
+| Method | URL | Desc. |
+|:------:|:---:| :----:|
+| GET | / | splash page |
+| GET | /dashboard | User Dashboard page |
+| GET | /feed | Survey Index |
+| GET | /survey-editor | Survey creation/edit/submit |
+| GET | /take-survey | Survey form |
+| GET | /login | Login form |
+| GET | /sign-up | Sign-up Form |
+
+## API Reference
+### Users
+
+| Method | URL | Desc. |
+|:------:|:---:| :----:|
+| POST | /sign-up | Store user credentials |
+| GET  | /users/:id | User details |
+| PUT | /users/:id | Update user details |
+| DELETE | /users/:id | Destroy user |
+| GET | /user-notifications/:id | Notifications for user |
+
+### Surveys (Generic)
+
+| Method | URL | Desc. |
+|:------:|:---:| :----:|
+| GET | /surveys | Survey list |
+| GET | /survey-results/:id | Survey results |
+| POST | /surveys | Submit completed survey |
+
+### Surveys (User)
+
+| Method | URL | Desc. |
+|:------:|:---:| :----:|
+| GET | /users/:id/published-surveys (/:id) | Users published surveys (survey) |
+| GET | /users/:id/completed-surveys (/:id) | Surveys User took (survey) |
+| GET | /users/:id/draft-surveys (/:id) | Users saved survey drafts (survey) |
+| POST | /users/:id/draft-surveys | Create draft survey |
+| POST | /users/:id/published-surveys/:id | Published drafted survey | 
+| PATCH | /users/:id/draft-surveys/:id | Edit draft survey |
+| DELETE | /users/:id/draft-surveys/:id | Destroy draft survey |
+| DELETE | /users/:id/published-surveys/:id | Destroy published survey |
