@@ -5,7 +5,7 @@ Routes and API references
 ### Page Routes
 | Method | URL | Desc. |
 |:------:|:---:| :----:|
-| GET | / | splash page |
+| GET | / | Splash page |
 | GET | /dashboard | User Dashboard page |
 | GET | /feed | Survey Index |
 | GET | /survey-editor | Survey creation/edit/submit |
@@ -36,11 +36,12 @@ Routes and API references
 
 | Method | URL | Desc. |
 |:------:|:---:| :----:|
-| GET | /users/:id/published-surveys (/:id) | Users published surveys (survey) |
-| GET | /users/:id/completed-surveys (/:id) | Surveys User took (survey) |
-| GET | /users/:id/draft-surveys (/:id) | Users saved survey drafts (survey) |
+| GET | /users/:id/published-surveys* | Users published surveys/survey |
+| GET | /users/:id/completed-surveys* | Surveys/survey User took |
+| GET | /users/:id/draft-surveys* | Users saved survey drafts/draft |
 | POST | /users/:id/draft-surveys | Create draft survey |
 | POST | /users/:id/published-surveys/:id | Published drafted survey | 
 | PATCH | /users/:id/draft-surveys/:id | Edit draft survey |
 | DELETE | /users/:id/draft-surveys/:id | Destroy draft survey |
 | DELETE | /users/:id/published-surveys/:id | Destroy published survey |
+#### * _Route for singular survey appends (/:id) to URL_
