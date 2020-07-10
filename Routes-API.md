@@ -7,8 +7,10 @@ Routes and API references
 |:------:|:---:| :----:|
 | GET | / | Splash page |
 | GET | /dashboard | User Dashboard page |
-| GET | /surveys/new | Survey creation |
-| GET | /surveys/:id/edit | Edit survey |
+| GET | /surveys/new | Survey creation page |
+| GET | /surveys | Survey list |
+| GET | /surveys/:id | Survey |
+| GET | /surveys/:id/results | Survey results |
 | GET | /login | Login form modal |
 | GET | /sign-up | Sign-up form modal |
 
@@ -29,9 +31,6 @@ Routes and API references
 
 | Method | URL | Desc. |
 |:------:|:---:| :----:|
-| GET | /surveys | Survey list |
-| GET | /surveys/:id | Survey |
-| GET | /surveys/:id/results | Survey results |
 | POST | /surveys | Create draft survey |
 | PATCH | /surveys/:id | Update draft survey | 
 | DELETE | /surveys/:id | Delete survey |
