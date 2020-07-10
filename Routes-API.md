@@ -22,8 +22,7 @@ Routes and API references
 |:------:|:---:| :----:|
 | GET  | /users/:id | User details |
 | GET | /user-notifications/:id | Notifications for user |
-| POST | /sign-up | Store user credentials |
-| POST | /login | Log user in |
+| POST | /users | Store user credentials |
 | PUT | /users/:id | Update user details |
 | DELETE | /users/:id | Destroy user |
 
