@@ -1,7 +1,7 @@
 # Routes
 Routes and API reference
 
-****
+
 ## Page Routes
 
 * GET /
@@ -25,7 +25,7 @@ Routes and API reference
 * GET /sign-up
   * sign-up Form
 
-****
+
 ## User Routes
 
 * POST /sign-up
@@ -43,7 +43,7 @@ Routes and API reference
 * API GET /user-notifications/:id
   * notifications per user
 
-****
+
 ## Survey Routes(Generic)
 
 * API GET /surveys
@@ -55,7 +55,6 @@ Routes and API reference
 * API POST /surveys
    * Submit completed survey
 
-****
 ## Survey Routes (User)
 
 * API GET /users/:id/published-surveys
