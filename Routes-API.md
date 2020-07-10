@@ -21,7 +21,7 @@ Routes and API references
 | Method | URL | Desc. |
 |:------:|:---:| :----:|
 | GET  | /users/:id | User details |
-| GET | /user/:id/notifications | Notifications for user |
+| GET | /users/:id/notifications | Notifications for user |
 | POST | /users | Store user credentials |
 | PATCH | /users/:id | Update user details |
 | DELETE | /users/:id | Destroy user |
