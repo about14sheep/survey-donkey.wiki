@@ -7,9 +7,8 @@ Routes and API references
 |:------:|:---:| :----:|
 | GET | / | Splash page |
 | GET | /dashboard | User Dashboard page |
-| GET | /feed | Survey index page |
-| GET | /survey-editor | Survey creation/edit/submit page |
-| GET | /take-survey | Survey form page |
+| GET | /surveys/new | Survey creation |
+| GET | /surveys/:id/edit | Edit survey |
 | GET | /login | Login form modal |
 | GET | /sign-up | Sign-up form modal |
 
@@ -18,30 +17,22 @@ Routes and API references
 
 | Method | URL | Desc. |
 |:------:|:---:| :----:|
-| POST | /sign-up | Store user credentials |
 | GET  | /users/:id | User details |
+| GET | /user-notifications/:id | Notifications for user |
+| POST | /sign-up | Store user credentials |
+| POST | /login | Log user in |
 | PUT | /users/:id | Update user details |
 | DELETE | /users/:id | Destroy user |
-| GET | /user-notifications/:id | Notifications for user |
 
-### Surveys (Generic)
+
+### Surveys
 
 | Method | URL | Desc. |
 |:------:|:---:| :----:|
 | GET | /surveys | Survey list |
-| GET | /survey-results/:id | Survey results |
-| POST | /surveys | Submit completed survey |
+| GET | /surveys/:id | Survey |
+| GET | /surveys/:id/results | Survey results |
+| POST | /surveys | Create draft survey |
+| PATCH | /surveys/:id | Update draft survey | 
+| DELETE | /surveys/:id | Delete survey |
 
-### Surveys (User)
-
-| Method | URL | Desc. |
-|:------:|:---:| :----:|
-| GET | /users/:id/published-surveys* | Users published surveys/survey |
-| GET | /users/:id/completed-surveys* | Surveys/survey User took |
-| GET | /users/:id/draft-surveys* | Users saved survey drafts/draft |
-| POST | /users/:id/draft-surveys | Create draft survey |
-| POST | /users/:id/published-surveys/:id | Published drafted survey | 
-| PATCH | /users/:id/draft-surveys/:id | Edit draft survey |
-| DELETE | /users/:id/draft-surveys/:id | Destroy draft survey |
-| DELETE | /users/:id/published-surveys/:id | Destroy published survey |
-#### * _Route for singular survey appends (/:id) to URL_
