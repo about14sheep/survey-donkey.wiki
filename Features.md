@@ -3,8 +3,8 @@ SurveyDoneky, a SurveyMonkey clone, is a site that allows users to create and sh
 
 ### 1. User profile creation, login and demo account
 - Create profile with username, email, password
-- Users have the ability to create a survey, edit/save surveys in progress, publish/share surveys, delete surveys.
-- Users will be able to see surveys they have created and participated in.
+- From their dashboard page users have the ability to create a survey, edit/save surveys in progress, publish/share surveys, delete surveys.
+- Also on the dashboard users will be able to see surveys they have created and participated in, and will be notified if one of their surveys has a new response.
 - Users will be able to fill out surveys.
 - Users can upvote surveys
 
