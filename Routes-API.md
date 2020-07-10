@@ -7,11 +7,11 @@ Routes and API references
 |:------:|:---:| :----:|
 | GET | / | Splash page |
 | GET | /dashboard | User Dashboard page |
-| GET | /feed | Survey Index |
-| GET | /survey-editor | Survey creation/edit/submit |
-| GET | /take-survey | Survey form |
-| GET | /login | Login form |
-| GET | /sign-up | Sign-up Form |
+| GET | /feed | Survey index page |
+| GET | /survey-editor | Survey creation/edit/submit page |
+| GET | /take-survey | Survey form page |
+| GET | /login | Login form modal |
+| GET | /sign-up | Sign-up form modal |
 
 ## API Reference
 ### Users
