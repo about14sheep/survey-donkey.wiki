@@ -7,7 +7,7 @@ Routes and API references
 |:------:|:---:| :----:|
 | GET | / | Splash page |
 | GET | /dashboard | User Dashboard page |
-| GET | /surveys/new | Survey creation/naming modal |
+| GET | /surveys/create | Survey creation/naming modal |
 | GET | /surveys/:id/edit | Survey editor |
 | GET | /surveys | Survey list |
 | GET | /surveys/:id | Survey |
