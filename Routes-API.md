@@ -35,5 +35,5 @@ Routes and API references
 |:------:|:---:| :----:|
 | POST | /surveys | Create draft survey |
 | PATCH | /surveys/:id | Update draft survey | 
-| DELETE | /surveys/:id | Delete survey |
+| DELETE | /surveys/delete/:id | Delete survey |
 
